@@ -1,0 +1,32 @@
+@font-face {
+  font-family: 'PBMelon';
+  src: url('~/assets/fonts/PBMelon-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  unicode-range: U+0E80-0EFF; /* Lao block */
+}
+
+@font-face {
+  font-family: 'PBMelon';
+  src: url('~/assets/fonts/PBMelon-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  unicode-range: U+0E80-0EFF;
+}
+
+/* English font (Bitcount Grid Double) */
+@font-face {
+  font-family: 'Kalam';
+  src: url('~/assets/fonts/Kalam-Regular.ttf') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  unicode-range: U+0000-007F, U+0080-00FF; /* Basic Latin + Latin-1 */
+}
+
+@font-face {
+  font-family: 'Kalam';
+  src: url('~/assets/fonts/Kalam-Bold.ttf') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  unicode-range: U+0000-007F, U+0080-00FF;
+}
